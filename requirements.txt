@@ -1,0 +1,22 @@
+# Frontend UI
+streamlit>=1.35.0
+
+# LangChain Core and Ecosystem
+langchain>=0.2.0
+langchain-community>=0.2.0
+langchain-core>=0.2.0
+
+# Vector Database
+qdrant-client>=1.9.0
+langchain-qdrant>=0.1.0
+
+# Free Local Embeddings
+langchain-huggingface>=0.0.3
+sentence-transformers>=2.7.0
+
+# LLM Provider (Groq)
+langchain-groq>=0.1.5
+
+# PDF Processing & Utilities
+pypdf>=4.2.0
+python-dotenv>=1.0.1

@@ -1,0 +1,18 @@
+# Virtual Environment
+venv/
+.venv/
+
+# Environment Variables
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Qdrant Local Storage
+qdrant_storage/
+test_qdrant_storage/
+*.pdf
+
+# Streamlit Cache
+.streamlit/
